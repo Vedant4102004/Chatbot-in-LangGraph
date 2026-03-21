@@ -9,7 +9,7 @@ from langchain_huggingface import HuggingFaceEndpoint, ChatHuggingFace
 
 llm = HuggingFaceEndpoint(
     repo_id="meta-llama/Llama-3.1-8B-Instruct",
-    huggingfacehub_api_token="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",
+    huggingfacehub_api_token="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",
     task="text-generation",
     max_new_tokens=1024, 
     do_sample=False,
