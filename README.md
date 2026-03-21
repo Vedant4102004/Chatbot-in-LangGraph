@@ -1,14 +1,10 @@
-```markdown
-# 🤖 Chatbot-in-LangGraph
+🤖 Chatbot-in-LangGraph
 
 <p align="center">
-  <a href="https://github.com/Vedant4102004/Chatbot-in-LangGraph">
-    <img src="https://img.shields.io/badge/Python-3.12+-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-    <img src="https://img.shields.io/badge/LangGraph-Stateful_AI-000000?style=for-the-badge&logo=chainlink&logoColor=white" />
-    <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white" />
-    <img src="https://img.shields.io/badge/SQLite-Database-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
-    <img src="https://img.shields.io/badge/OS-Linux%20%2F%20Ubuntu-E94822?style=for-the-badge&logo=ubuntu&logoColor=white" />
-  </p>
+  <img src="[https://img.shields.io/badge/Python-3.12+-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.12+-3776AB?style=for-the-badge&logo=python&logoColor=white)" />
+  <img src="[https://img.shields.io/badge/LangGraph-Stateful_AI-000000?style=for-the-badge&logo=chainlink&logoColor=white](https://img.shields.io/badge/LangGraph-Stateful_AI-000000?style=for-the-badge&logo=chainlink&logoColor=white)" />
+  <img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white)" />
+  <img src="[https://img.shields.io/badge/SQLite-Database-003B57?style=for-the-badge&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQLite-Database-003B57?style=for-the-badge&logo=sqlite&logoColor=white)" />
 </p>
 
 <p align="center">
@@ -25,9 +21,9 @@
 | :--- | :--- | :--- |
 | Uses **LangGraph** to manage complex agentic workflows and tool-calling logic. | Leverages `SqliteSaver` for long-term conversation retention and thread management. | A clean, modern frontend designed for real-time interaction and history tracking. |
 
-* **🔄 Thread-Specific Conversations:** Continue any past chat session using unique Thread IDs.
-* **🧩 Modular Backend:** Clean separation between the LangGraph logic and the UI layer.
-* **🛡️ Error-Resilient:** Built-in handling for tool execution and state transitions.
+* **Thread-Specific Conversations:** Continue any past chat session using unique Thread IDs.
+* **Modular Backend:** Clean separation between the LangGraph logic and the UI layer.
+* **Error-Resilient:** Built-in handling for tool execution and state transitions.
 
 ---
 
@@ -37,7 +33,7 @@
 * **Framework:** [LangChain](https://github.com/langchain-ai/langchain)
 * **Persistence:** SQLite via `langgraph-checkpoint-sqlite`
 * **Frontend:** [Streamlit](https://streamlit.io/)
-* **Development Env:** Ubuntu / Debian-based Linux
+* **Environment:** Linux (Ubuntu/Debian based)
 
 ---
 
@@ -45,17 +41,14 @@
 
 ### 1. Clone & Navigate
 ```bash
-git clone [https://github.com/Vedant4102004/Chatbot-in-LangGraph.git](https://github.com/Vedant4102004/Chatbot-in-LangGraph.git)
+git clone https://github.com/Vedant4102004/Chatbot-in-LangGraph.git
 cd Chatbot-in-LangGraph
 ```
 
 ### 2. Environment Setup
 ```bash
-# Create and activate venv
 python3 -m venv venv
 source venv/bin/activate
-
-# Install required packages
 pip install langgraph langgraph-checkpoint-sqlite streamlit langchain-openai
 ```
 
@@ -68,7 +61,7 @@ streamlit run streamlit_frontend_threading.py
 
 ## 📂 Project Architecture
 
-```bash
+```text
 Chatbot-in-LangGraph/
 ├── streamlit_frontend_threading.py  # Primary UI Controller
 ├── langgraph_database_backend.py    # SQLite & State Management
@@ -81,10 +74,12 @@ Chatbot-in-LangGraph/
 ## 🤝 Contributing
 Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/Vedant4102004/Chatbot-in-LangGraph/issues).
 
+---
+
 <p align="center">
-  Developed with ❤️ by <a href="https://github.com/Vedant4102004">Vedant Gawande</a>
+  Developed by <a href="[https://github.com/Vedant4102004](https://github.com/Vedant4102004)">Vedant</a>
 </p>
-```
 
 ---
+
 
