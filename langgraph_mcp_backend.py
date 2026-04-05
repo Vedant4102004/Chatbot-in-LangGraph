@@ -35,7 +35,7 @@ def run_async(coro):
 def submit_async_task(coro):
     """Schedule a coroutine on the backend event loop."""
     return _submit_async(coro)
-hf_api_key = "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"
+hf_api_key = "your api token"
 
 llm = HuggingFaceEndpoint(
     repo_id="meta-llama/Llama-3.1-8B-Instruct",
